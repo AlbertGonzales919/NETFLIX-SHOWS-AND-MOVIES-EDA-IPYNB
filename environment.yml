@@ -1,0 +1,8 @@
+name: netflix-eda-env
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - jupyter
